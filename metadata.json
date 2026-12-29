@@ -1,0 +1,6 @@
+{
+  "name": "Shailesh Sadan",
+  "description": "Budget-friendly hotel and pilgrim stay near Thana in Madhuban, Birangara, Giridih, Jharkhand, approximately 600 metres from the Parasnath (Shikharji) foothills.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
